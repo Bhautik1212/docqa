@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: docqa
+    runtime: docker
+    plan: free
+    healthCheckPath: /
